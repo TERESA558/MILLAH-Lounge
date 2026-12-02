@@ -1,0 +1,661 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Order delicious meals from MILLAH Lounge in Kwa Vonza, Kitui, Kenya.">
+  <title>MILLAH Lounge | Food Delivery</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <span class="brand-mark">M</span>
+      <span>
+        <strong>MILLAH LOUNGE</strong>
+        <small>Delicious food. Exceptional experience.</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#home">Home</a>
+      <a href="#menu">Our Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cart" href="#cart">My Cart <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MILLAH LOUNGE</p>
+        <h1>Good food.<br><span>Good moments.</span></h1>
+        <p>Choose your favourite meal and place your order online. We are here for you, day and night.</p>
+        <a class="button button-gold" href="#menu">Explore the menu</a>
+        <div class="hero-note">
+          <span class="status-dot"></span>
+          Open 24 hours · Kwa Vonza, Kitui
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <div class="hero-panel-inner">
+          <span class="panel-kicker">MADE WITH CARE</span>
+          <span class="panel-big">A better<br>food moment.</span>
+          <span class="panel-line"></span>
+          <span class="panel-small">MILLAH LOUNGE · KWA VONZA</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FRESHLY PREPARED</p>
+          <h2>Explore our menu</h2>
+        </div>
+        <p>Choose a meal, add it to your cart, then complete the order form.</p>
+      </div>
+
+      <div class="category-list" id="category-list">
+        <button class="category-button active" data-category="all">All meals</button>
+        <button class="category-button" data-category="breakfast">Breakfast</button>
+        <button class="category-button" data-category="main">Main meals</button>
+        <button class="category-button" data-category="fastfood">Fast foods</button>
+        <button class="category-button" data-category="chicken">Chicken</button>
+        <button class="category-button" data-category="beverages">Beverages</button>
+      </div>
+
+      <div class="menu-grid" id="menu-grid">
+
+        <article class="food-card" data-category="breakfast">
+          <div class="food-art food-art-one">
+            <span>MILLAH LOUNGE</span>
+            <strong>01</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">BREAKFAST</p>
+            <h3>Mandazi</h3>
+            <p class="food-description">Soft, freshly prepared Kenyan mandazi.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 30</strong>
+              <button class="add-button" type="button" data-name="Mandazi" data-price="30">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="breakfast">
+          <div class="food-art food-art-two">
+            <span>MILLAH LOUNGE</span>
+            <strong>02</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">BREAKFAST</p>
+            <h3>Chapati</h3>
+            <p class="food-description">Fresh, soft and delicious chapati.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 50</strong>
+              <button class="add-button" type="button" data-name="Chapati" data-price="50">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="breakfast">
+          <div class="food-art food-art-three">
+            <span>MILLAH LOUNGE</span>
+            <strong>03</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">BREAKFAST</p>
+            <h3>Pancakes</h3>
+            <p class="food-description">Fluffy pancakes served fresh.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 250</strong>
+              <button class="add-button" type="button" data-name="Pancakes" data-price="250">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="breakfast">
+          <div class="food-art food-art-one">
+            <span>MILLAH LOUNGE</span>
+            <strong>04</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">BREAKFAST</p>
+            <h3>Spanish Omelette</h3>
+            <p class="food-description">Egg omelette with fresh vegetables.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 250</strong>
+              <button class="add-button" type="button" data-name="Spanish Omelette" data-price="250">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="breakfast">
+          <div class="food-art food-art-two">
+            <span>MILLAH LOUNGE</span>
+            <strong>05</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">BREAKFAST</p>
+            <h3>Sausages</h3>
+            <p class="food-description">Tasty grilled breakfast sausages.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 100</strong>
+              <button class="add-button" type="button" data-name="Sausages" data-price="100">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="breakfast">
+          <div class="food-art food-art-three">
+            <span>MILLAH LOUNGE</span>
+            <strong>06</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">BREAKFAST</p>
+            <h3>Full Breakfast</h3>
+            <p class="food-description">A filling breakfast selection.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 450</strong>
+              <button class="add-button" type="button" data-name="Full Breakfast" data-price="450">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="beverages">
+          <div class="food-art food-art-one">
+            <span>MILLAH LOUNGE</span>
+            <strong>07</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">BEVERAGES</p>
+            <h3>Kenyan Tea</h3>
+            <p class="food-description">Hot Kenyan tea with milk.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 80</strong>
+              <button class="add-button" type="button" data-name="Kenyan Tea" data-price="80">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="beverages">
+          <div class="food-art food-art-two">
+            <span>MILLAH LOUNGE</span>
+            <strong>08</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">BEVERAGES</p>
+            <h3>Coffee</h3>
+            <p class="food-description">Freshly prepared hot coffee.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 150</strong>
+              <button class="add-button" type="button" data-name="Coffee" data-price="150">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="main">
+          <div class="food-art food-art-three">
+            <span>MILLAH LOUNGE</span>
+            <strong>09</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">MAIN</p>
+            <h3>Ugali and Sukuma</h3>
+            <p class="food-description">Kenyan ugali served with sukuma wiki.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 250</strong>
+              <button class="add-button" type="button" data-name="Ugali and Sukuma" data-price="250">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="main">
+          <div class="food-art food-art-one">
+            <span>MILLAH LOUNGE</span>
+            <strong>10</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">MAIN</p>
+            <h3>Ugali and Beef Stew</h3>
+            <p class="food-description">Tender beef stew with ugali.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 450</strong>
+              <button class="add-button" type="button" data-name="Ugali and Beef Stew" data-price="450">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="main">
+          <div class="food-art food-art-two">
+            <span>MILLAH LOUNGE</span>
+            <strong>11</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">MAIN</p>
+            <h3>Rice and Beans</h3>
+            <p class="food-description">Rice served with delicious beans.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 250</strong>
+              <button class="add-button" type="button" data-name="Rice and Beans" data-price="250">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="main">
+          <div class="food-art food-art-three">
+            <span>MILLAH LOUNGE</span>
+            <strong>12</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">MAIN</p>
+            <h3>Pilau</h3>
+            <p class="food-description">Spiced Kenyan-style pilau rice.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 400</strong>
+              <button class="add-button" type="button" data-name="Pilau" data-price="400">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="chicken">
+          <div class="food-art food-art-one">
+            <span>MILLAH LOUNGE</span>
+            <strong>13</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">CHICKEN</p>
+            <h3>Chicken Stew and Rice</h3>
+            <p class="food-description">Chicken stew served with rice.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 550</strong>
+              <button class="add-button" type="button" data-name="Chicken Stew and Rice" data-price="550">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="main">
+          <div class="food-art food-art-two">
+            <span>MILLAH LOUNGE</span>
+            <strong>14</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">MAIN</p>
+            <h3>Beef Biryani</h3>
+            <p class="food-description">Aromatic rice with seasoned beef.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 650</strong>
+              <button class="add-button" type="button" data-name="Beef Biryani" data-price="650">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="main">
+          <div class="food-art food-art-three">
+            <span>MILLAH LOUNGE</span>
+            <strong>15</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">MAIN</p>
+            <h3>Fried Fish and Ugali</h3>
+            <p class="food-description">Fish served with ugali and vegetables.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 650</strong>
+              <button class="add-button" type="button" data-name="Fried Fish and Ugali" data-price="650">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="main">
+          <div class="food-art food-art-one">
+            <span>MILLAH LOUNGE</span>
+            <strong>16</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">MAIN</p>
+            <h3>Nyama Choma</h3>
+            <p class="food-description">Delicious roasted meat.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 900</strong>
+              <button class="add-button" type="button" data-name="Nyama Choma" data-price="900">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="main">
+          <div class="food-art food-art-two">
+            <span>MILLAH LOUNGE</span>
+            <strong>17</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">MAIN</p>
+            <h3>Githeri</h3>
+            <p class="food-description">Traditional Kenyan maize and beans.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 200</strong>
+              <button class="add-button" type="button" data-name="Githeri" data-price="200">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="main">
+          <div class="food-art food-art-three">
+            <span>MILLAH LOUNGE</span>
+            <strong>18</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">MAIN</p>
+            <h3>Mukimo and Beef</h3>
+            <p class="food-description">Traditional mukimo served with beef.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 500</strong>
+              <button class="add-button" type="button" data-name="Mukimo and Beef" data-price="500">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="chicken">
+          <div class="food-art food-art-one">
+            <span>MILLAH LOUNGE</span>
+            <strong>19</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">CHICKEN</p>
+            <h3>Grilled Chicken</h3>
+            <p class="food-description">Deliciously prepared grilled chicken.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 850</strong>
+              <button class="add-button" type="button" data-name="Grilled Chicken" data-price="850">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="chicken">
+          <div class="food-art food-art-two">
+            <span>MILLAH LOUNGE</span>
+            <strong>20</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">CHICKEN</p>
+            <h3>Fried Chicken</h3>
+            <p class="food-description">Crispy, freshly fried chicken.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 650</strong>
+              <button class="add-button" type="button" data-name="Fried Chicken" data-price="650">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="fastfood">
+          <div class="food-art food-art-three">
+            <span>MILLAH LOUNGE</span>
+            <strong>21</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">FASTFOOD</p>
+            <h3>Beef Burger</h3>
+            <p class="food-description">A tasty burger made with fresh ingredients.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 550</strong>
+              <button class="add-button" type="button" data-name="Beef Burger" data-price="550">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="fastfood">
+          <div class="food-art food-art-one">
+            <span>MILLAH LOUNGE</span>
+            <strong>22</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">FASTFOOD</p>
+            <h3>Chips</h3>
+            <p class="food-description">Golden, crispy fried chips.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 200</strong>
+              <button class="add-button" type="button" data-name="Chips" data-price="200">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="chicken">
+          <div class="food-art food-art-two">
+            <span>MILLAH LOUNGE</span>
+            <strong>23</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">CHICKEN</p>
+            <h3>Chips and Chicken</h3>
+            <p class="food-description">Crispy chips served with chicken.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 700</strong>
+              <button class="add-button" type="button" data-name="Chips and Chicken" data-price="700">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="fastfood">
+          <div class="food-art food-art-three">
+            <span>MILLAH LOUNGE</span>
+            <strong>24</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">FASTFOOD</p>
+            <h3>Pizza</h3>
+            <p class="food-description">A delicious pizza with tasty toppings.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 900</strong>
+              <button class="add-button" type="button" data-name="Pizza" data-price="900">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="fastfood">
+          <div class="food-art food-art-one">
+            <span>MILLAH LOUNGE</span>
+            <strong>25</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">FASTFOOD</p>
+            <h3>Samosa</h3>
+            <p class="food-description">Crispy pastry with a savoury filling.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 80</strong>
+              <button class="add-button" type="button" data-name="Samosa" data-price="80">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="fastfood">
+          <div class="food-art food-art-two">
+            <span>MILLAH LOUNGE</span>
+            <strong>26</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">FASTFOOD</p>
+            <h3>Hot Dog</h3>
+            <p class="food-description">A tasty hot dog with fresh toppings.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 300</strong>
+              <button class="add-button" type="button" data-name="Hot Dog" data-price="300">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="beverages">
+          <div class="food-art food-art-three">
+            <span>MILLAH LOUNGE</span>
+            <strong>27</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">BEVERAGES</p>
+            <h3>Soda</h3>
+            <p class="food-description">Chilled soft drink.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 80</strong>
+              <button class="add-button" type="button" data-name="Soda" data-price="80">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="beverages">
+          <div class="food-art food-art-one">
+            <span>MILLAH LOUNGE</span>
+            <strong>28</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">BEVERAGES</p>
+            <h3>Bottled Water</h3>
+            <p class="food-description">Refreshing bottled drinking water.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 50</strong>
+              <button class="add-button" type="button" data-name="Bottled Water" data-price="50">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="beverages">
+          <div class="food-art food-art-two">
+            <span>MILLAH LOUNGE</span>
+            <strong>29</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">BEVERAGES</p>
+            <h3>Fresh Mango Juice</h3>
+            <p class="food-description">Fresh mango juice.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 150</strong>
+              <button class="add-button" type="button" data-name="Fresh Mango Juice" data-price="150">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="beverages">
+          <div class="food-art food-art-three">
+            <span>MILLAH LOUNGE</span>
+            <strong>30</strong>
+          </div>
+          <div class="food-card-body">
+            <p class="food-category">BEVERAGES</p>
+            <h3>Fresh Passion Juice</h3>
+            <p class="food-description">Refreshing passion fruit juice.</p>
+            <div class="food-card-bottom">
+              <strong>KSh 150</strong>
+              <button class="add-button" type="button" data-name="Fresh Passion Juice" data-price="150">Add to cart +</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="menu-note">
+        The menu items and prices shown are examples. We will update them with your actual menu.
+      </p>
+    </section>
+
+    <section class="order-area" id="cart">
+      <div class="section-wrap order-layout">
+
+        <div class="cart-panel">
+          <p class="eyebrow">YOUR SELECTION</p>
+          <h2>Your shopping cart</h2>
+
+          <div id="cart-items" class="cart-items">
+            <p class="empty-cart">Your cart is currently empty. Add a meal from the menu to begin.</p>
+          </div>
+
+          <div class="cart-total-row">
+            <span>Food subtotal</span>
+            <strong>KSh <span id="cart-total">0</span></strong>
+          </div>
+
+          <p class="delivery-note">
+            Any delivery charge will be confirmed by MILLAH Lounge before your order is finalised.
+          </p>
+
+          <button class="text-button" id="clear-cart" type="button">Clear cart</button>
+        </div>
+
+        <div class="checkout-panel">
+          <p class="eyebrow">ALMOST THERE</p>
+          <h2>Delivery details</h2>
+          <p class="form-intro">Enter your details carefully so the lounge can contact you about your order.</p>
+
+          <form id="checkout-form">
+
+            <label for="customer-name">Your full name</label>
+            <input id="customer-name" name="customerName" required maxlength="100" placeholder="e.g. Jane Doe">
+
+            <label for="customer-phone">Phone number</label>
+            <input id="customer-phone" name="phone" type="tel" required maxlength="25" placeholder="e.g. 07XXXXXXXX">
+
+            <label for="delivery-address">Delivery location / address</label>
+            <textarea id="delivery-address" name="address" required maxlength="500" rows="3" placeholder="Estate, building, landmark or directions"></textarea>
+
+            <label for="order-notes">Additional instructions <span>(optional)</span></label>
+            <textarea id="order-notes" name="notes" maxlength="500" rows="2" placeholder="Anything the kitchen or delivery team should know?"></textarea>
+
+            <div class="payment-info">
+              <strong>Payment</strong>
+              <p>Payment arrangements will be confirmed directly with MILLAH Lounge. This website does not collect card or mobile-money payments yet.</p>
+            </div>
+
+            <button class="button button-gold submit-order" id="submit-order" type="submit">Submit order</button>
+
+            <p id="checkout-message" class="checkout-message" role="status" aria-live="polite"></p>
+
+            <p class="privacy-note">
+              By submitting, you agree that MILLAH Lounge may use these details to process and follow up on your order.
+            </p>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div>
+        <p class="eyebrow">OUR STORY</p>
+        <h2>Welcome to MILLAH Lounge</h2>
+      </div>
+      <p>
+        MILLAH Lounge is committed to serving delicious meals and providing customers with a convenient food-ordering experience. We are based in Kwa Vonza, Kitui, Kenya, and operate 24 hours a day.
+      </p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <div>
+          <p class="eyebrow">WE ARE HERE FOR YOU</p>
+          <h2>Talk to MILLAH Lounge</h2>
+          <p>Contact us if you have a question about the menu, delivery or an order.</p>
+        </div>
+
+        <div class="contact-details">
+          <a href="tel:0799782629"><span>PHONE</span>0799782629</a>
+          <a href="mailto:mariatutecone9@gmail.com"><span>EMAIL</span>mariatutecone9@gmail.com</a>
+          <p><span>LOCATION</span>Kwa Vonza, Kitui, Kenya</p>
+          <p><span>OPENING HOURS</span>Open 24 hours, 7 days a week</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">MILLAH LOUNGE</a>
+    <p>Kwa Vonza, Kitui, Kenya · Open 24/7</p>
+    <p>© <span id="current-year">2026</span> MILLAH Lounge. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
